@@ -1,0 +1,24 @@
+.result{
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+    width: 350px;
+    font-size:xx-large;
+}
+.num_button{
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    background-color: grey;
+    color: white;
+    font-size: large;
+}
+.btn_grid{
+    display:grid;
+    gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px;
+    background-color: black;
+    text-align: center;
+    padding-top: 20px;
+    width: 300px;
+}
